@@ -9,12 +9,14 @@ Prophet makes it much more straightforward to create a reasonable, accurate fore
 
 For comparison we are using Support Vector Machine (SVM) and Polynomial Regression, because they are commonly used to predict large datasets.
 
-** Best features of SVM are:**
+**Best features of SVM are:**
+
         -Effective in high dimensional spaces.
         -Still effective in cases where number of dimensions is greater than the number of samples.
         -The model produced by Support Vector Regression depends only on a subset of the training data, because the cost function for building the model ignores any training data close to the model prediction.
 
-** Best features of Polynomial Regression are:**
+**Best features of Polynomial Regression are:**
+
         -Polynomial provides the best approximation of the relationship between the dependent and independent variable.
         -A Broad range of function can be fit under it.
         -Polynomial basically fits a wide range of curvature.
